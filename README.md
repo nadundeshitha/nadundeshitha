@@ -160,13 +160,52 @@ I focus on bridging the gap between physiological signal processing and robust h
 
 ---
 
-### Skills
+### Tech Stack
 
-| Area | Technologies & Tools |
-| :--- | :--- |
-| **Programming & ML** | Python · C++ · MATLAB · Java · PyTorch · TensorFlow · NumPy · Scikit-learn |
-| **Hardware & CAD** | STM32 · ESP32 · Raspberry Pi · Arduino · Altium Designer · EasyEDA · SolidWorks · Fusion · LTspice · Proteus |
-| **Web & Design** | React · Supabase · Vercel · LaTeX · Photoshop · Illustrator · Premiere Pro · After Effects |
+**Programming & Machine Learning**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
+
+**Hardware, Embedded, Robotics & CAD**
+
+<p>
+  <img alt="STM32" src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
+  <img alt="ESP32" src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
+  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img alt="Altium Designer" src="https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge" />
+  <img alt="EasyEDA" src="https://img.shields.io/badge/EasyEDA-1E62B0?style=for-the-badge&logoColor=white" />
+  <img alt="SolidWorks" src="https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logoColor=white" />
+  <img alt="Autodesk Fusion" src="https://img.shields.io/badge/Autodesk_Fusion-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
+  <img alt="LTspice" src="https://img.shields.io/badge/LTspice-0067B9?style=for-the-badge&logoColor=white" />
+  <img alt="Proteus" src="https://img.shields.io/badge/Proteus-0055A4?style=for-the-badge&logoColor=white" />
+  <img alt="Atmel" src="https://img.shields.io/badge/Atmel-0079C1?style=for-the-badge&logoColor=white" />
+  <img alt="Webots" src="https://img.shields.io/badge/Webots-0D47A1?style=for-the-badge&logoColor=white" />
+</p>
+
+**Web, Design & Documentation**
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
+  <img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
+  <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logoColor=white" />
+  <img alt="Illustrator" src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logoColor=white" />
+  <img alt="Premiere Pro" src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logoColor=white" />
+  <img alt="After Effects" src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logoColor=white" />
+</p>
 
 ---
 
