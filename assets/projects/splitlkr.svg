@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#0f3d3e" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="heroCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020617" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bg)" />
+  <circle cx="680" cy="80" r="170" fill="#14b8a6" opacity="0.12" />
+  <circle cx="110" cy="390" r="150" fill="#10b981" opacity="0.1" />
+
+  <!-- Left Title Column -->
+  <g transform="translate(56, 118)">
+    <rect x="0" y="0" width="96" height="26" rx="13" fill="#14b8a6" fill-opacity="0.2" stroke="#2dd4bf" stroke-opacity="0.4" />
+    <text x="48" y="17" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="middle" letter-spacing="0.8">LIVE PWA</text>
+
+    <text x="0" y="76" font-family="Inter, Segoe UI, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-1">Split<tspan fill="#2dd4bf">LKR</tspan></text>
+    <text x="0" y="108" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">LKR Expense Splitter for Trips</text>
+    <text x="0" y="130" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">&amp; Shared Living</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 158)" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">
+      <rect x="0" y="0" width="116" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" />
+      <text x="58" y="18" text-anchor="middle">Receipt Scan</text>
+
+      <rect x="126" y="0" width="124" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" />
+      <text x="188" y="18" text-anchor="middle">Realtime Sync</text>
+
+      <rect x="0" y="38" width="136" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" />
+      <text x="68" y="56" text-anchor="middle">Debt Simplifier</text>
+
+      <rect x="146" y="38" width="104" height="28" rx="8" fill="#ffffff" fill-opacity="0.1" />
+      <text x="198" y="56" text-anchor="middle">PDF Export</text>
+    </g>
+  </g>
+
+  <!-- Right Mobile UI Mockup Card -->
+  <g transform="translate(430, 42)" filter="url(#shadow)">
+    <rect x="0" y="0" width="316" height="366" rx="26" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <text x="24" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Split<tspan fill="#2dd4bf">LKR</tspan></text>
+    <rect x="236" y="19" width="56" height="22" rx="11" fill="#134e4a" />
+    <text x="264" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#5eead4" text-anchor="middle">Synced</text>
+
+    <rect x="20" y="52" width="276" height="106" rx="18" fill="url(#heroCard)" />
+    <text x="36" y="76" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#ccfbf1" letter-spacing="0.6">OVERALL NET BALANCE</text>
+    <text x="36" y="108" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#ffffff">+Rs. 14,250.00</text>
+    <rect x="36" y="122" width="118" height="24" rx="8" fill="#ffffff" fill-opacity="0.16" />
+    <text x="46" y="138" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#d1fae5">Owed: Rs. 18,500</text>
+    <rect x="162" y="122" width="118" height="24" rx="8" fill="#ffffff" fill-opacity="0.16" />
+    <text x="172" y="138" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#ffe4e6">Owe: Rs. 4,250</text>
+
+    <rect x="20" y="174" width="276" height="54" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="32" y="186" width="30" height="30" rx="9" fill="#f59e0b" fill-opacity="0.2" />
+    <circle cx="47" cy="201" r="6" fill="#fbbf24" />
+    <text x="74" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Dinner (Itemized + 10%)</text>
+    <text x="74" y="215" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#94a3b8">Scanned receipt • 4 members</text>
+    <text x="282" y="205" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#34d399" text-anchor="end">Rs. 13,200</text>
+
+    <rect x="20" y="238" width="276" height="54" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="32" y="250" width="30" height="30" rx="9" fill="#0ea5e9" fill-opacity="0.2" />
+    <circle cx="47" cy="265" r="6" fill="#38bdf8" />
+    <text x="74" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Shared Transport &amp; Fuel</text>
+    <text x="74" y="279" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#94a3b8">Multi-payer • Equal split</text>
+    <text x="282" y="269" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#f8fafc" text-anchor="end">Rs. 24,000</text>
+
+    <rect x="20" y="304" width="276" height="44" rx="12" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-opacity="0.35" />
+    <text x="34" y="324" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#6ee7b7">SIMPLIFIED SETTLEMENT</text>
+    <text x="34" y="339" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#ecfdf5">2 transfers instead of 5</text>
+    <rect x="228" y="314" width="56" height="24" rx="8" fill="#10b981" />
+    <text x="256" y="330" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="800" fill="#022c22" text-anchor="middle">Settle</text>
+  </g>
+</svg>
