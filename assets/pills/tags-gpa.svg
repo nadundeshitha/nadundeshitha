@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="325" height="24" viewBox="0 0 325 24">
+  <rect x="0.5" y="0.5" width="75" height="23" rx="12" fill="#94a3b8" fill-opacity="0.14" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1" />
+  <text x="38" y="15.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#7d8fa8" text-anchor="middle">JavaScript</text>
+  <rect x="82.5" y="0.5" width="92" height="23" rx="12" fill="#94a3b8" fill-opacity="0.14" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1" />
+  <text x="128.5" y="15.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#7d8fa8" text-anchor="middle">Chrome MV3</text>
+  <rect x="181.5" y="0.5" width="93" height="23" rx="12" fill="#94a3b8" fill-opacity="0.14" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1" />
+  <text x="228" y="15.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#7d8fa8" text-anchor="middle">DOM Parsing</text>
+  <rect x="281.5" y="0.5" width="43" height="23" rx="12" fill="#94a3b8" fill-opacity="0.14" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1" />
+  <text x="303" y="15.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#7d8fa8" text-anchor="middle">CSS</text>
+</svg>

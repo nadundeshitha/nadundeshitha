@@ -1,45 +1,9 @@
 <div align="center">
-  <a href="https://nadundeshitha.online" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Hi, I'm Nadun Bandara — Biomedical Engineering Undergraduate at the University of Moratuwa" src="./assets/hero-dark.svg" width="100%" />
-    </picture>
-  </a>
+  <a href="https://nadundeshitha.online" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Hi, I'm Nadun Bandara, Biomedical Engineering Undergraduate at the University of Moratuwa" src="./assets/hero-dark.svg" width="100%" /></picture></a>
 
   <br /><br />
 
-  <a href="https://nadundeshitha.online">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
-      <img alt="Portfolio — nadundeshitha.online" src="./assets/btn-portfolio-dark.svg" height="48" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://nadundeshitha.online/assets/docs/nadun_bandara_cv.pdf?v=5">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-cv-light.svg" />
-      <img alt="Download CV" src="./assets/btn-cv-dark.svg" height="48" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/nadundeshitha/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
-      <img alt="LinkedIn — /in/nadundeshitha" src="./assets/btn-linkedin-dark.svg" height="48" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="mailto:nadundeshitha828@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
-      <img alt="Email — Get in touch" src="./assets/btn-email-dark.svg" height="48" />
-    </picture>
-  </a>
+  <a href="https://nadundeshitha.online"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Portfolio" src="./assets/btn-portfolio-dark.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://nadundeshitha.online/assets/docs/nadun_bandara_cv.pdf?v=5"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-cv-light.svg" /><img alt="Download CV" src="./assets/btn-cv-dark.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nadundeshitha/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="mailto:nadundeshitha828@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email" src="./assets/btn-email-dark.svg" height="40" /></picture></a>
 </div>
 
 ---
@@ -60,51 +24,58 @@ I focus on bridging the gap between physiological signal processing and robust h
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/projects/hemosense.jpg" alt="HemoSense" width="100%" />
-      <br />
-      <strong>HemoSense</strong> — Non-invasive PPH blood-loss monitor with capacitive sensing &amp; ML telemetry.<br />
-      <sub><a href="https://lnkd.in/p/gj4rFAeA">1st Runner-Up SLIoT '26</a> · <a href="https://lnkd.in/p/gWUPtzcN">2nd Runner-Up NetX IoT '26</a> · ESP32, C++, ML, IoT</sub>
+      <h4>HemoSense</h4>
+      <p>
+        <a href="https://lnkd.in/p/gj4rFAeA"><img alt="1st Runner-Up · SLIoT 2026" src="./assets/pills/award-sliot.svg" height="24" /></a>&nbsp;<a href="https://lnkd.in/p/gWUPtzcN"><img alt="2nd Runner-Up · NetX IoT 2026" src="./assets/pills/award-netx.svg" height="24" /></a>
+      </p>
+      <p>Non-invasive biomedical device for early Postpartum Hemorrhage (PPH) detection using a capacitive absorbent pad and custom ML models for real-time blood volume estimation and IoT telemetry.</p>
+      <p><img alt="C++, ESP32, Machine Learning, IoT" src="./assets/pills/tags-hemosense.svg" height="24" /></p>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/projects/neurosense.jpg" alt="NeuroSense" width="100%" />
-      <br />
-      <strong>NeuroSense</strong> — Portable non-invasive intracranial pressure (ICP) monitor with live IoT dashboard.<br />
-      <sub>Biomedical · Signal Processing · Sensors · IoT</sub>
+      <h4>NeuroSense: Non-Invasive ICP Monitor</h4>
+      <p>Portable, non-invasive biomedical system to monitor intracranial pressure (ICP) through the ear by detecting minute tympanic membrane movements with wireless IoT telemetry.</p>
+      <p><img alt="Biomedical, Signal Processing, IoT, Sensors" src="./assets/pills/tags-neurosense.svg" height="24" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nadundeshitha/Oasis-EN3150-A3">
-        <img src="./assets/projects/oct_cnn.jpg" alt="Edge Retinal OCT Classification CNN" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/nadundeshitha/Oasis-EN3150-A3">Edge Retinal OCT CNN</a></strong> — Compact PyTorch CNN on OCTMNIST (96%+ fewer params, &gt;91% acc).<br />
-      <sub>PyTorch · Edge AI · Deep Learning · <a href="https://github.com/nadundeshitha/Oasis-EN3150-A3">GitHub →</a></sub>
+      <a href="https://github.com/nadundeshitha/Oasis-EN3150-A3"><img src="./assets/projects/oct_cnn.jpg" alt="Edge Retinal OCT Classification CNN" width="100%" /></a>
+      <h4><a href="https://github.com/nadundeshitha/Oasis-EN3150-A3">Edge Retinal OCT Classification CNN</a></h4>
+      <p>
+        <img alt="96%+ Parameter Reduction" src="./assets/pills/metric-oct-param.svg" height="24" />&nbsp;<img alt=">91% Accuracy" src="./assets/pills/metric-oct-acc.svg" height="24" />
+      </p>
+      <p>Hardware-aware compact CNN using Depthwise Separable Convolutions on OCTMNIST with cryptographic pixel-hashing to eliminate data leakage. <a href="https://github.com/nadundeshitha/Oasis-EN3150-A3">View Repo →</a></p>
+      <p><img alt="PyTorch, Deep Learning, Edge AI, OCTMNIST" src="./assets/pills/tags-oct.svg" height="24" /></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://lnkd.in/p/gfQHp-Yg">
-        <img src="./assets/projects/mobile_robot.jpg" alt="Autonomous Mobile Robot Design" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://lnkd.in/p/gfQHp-Yg">Autonomous Mobile Robot</a></strong> — Custom SolidWorks chassis, power layout, and ball-actuation system.<br />
-      <sub>1st Place EN2533 · SolidWorks · Robotics · <a href="https://lnkd.in/p/gfQHp-Yg">Showcase →</a></sub>
+      <a href="https://lnkd.in/p/gfQHp-Yg"><img src="./assets/projects/mobile_robot.jpg" alt="Autonomous Mobile Robot Design" width="100%" /></a>
+      <h4><a href="https://lnkd.in/p/gfQHp-Yg">Autonomous Mobile Robot Design</a></h4>
+      <p>
+        <a href="https://lnkd.in/p/gfQHp-Yg"><img alt="1st Place · EN2533 Competition" src="./assets/pills/award-en2533.svg" height="24" /></a>
+      </p>
+      <p>Mechanical and hardware architecture for a competition-winning autonomous mobile robot with custom SolidWorks chassis, modular power layout, and ball-actuation mechanisms. <a href="https://lnkd.in/p/gfQHp-Yg">Showcase →</a></p>
+      <p><img alt="SolidWorks, Robotics, Hardware, CAD" src="./assets/pills/tags-robot.svg" height="24" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nadundeshitha/splitlkr">
-        <img src="./assets/projects/splitlkr.svg" alt="SplitLKR" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/nadundeshitha/splitlkr">SplitLKR</a></strong> — Offline-first LKR expense splitter PWA with Gemini Vision receipt scanning &amp; realtime sync.<br />
-      <sub>React · Supabase · Vercel · <a href="https://splitlkr.vercel.app">Live App</a> · <a href="https://github.com/nadundeshitha/splitlkr">GitHub →</a></sub>
+      <a href="https://github.com/nadundeshitha/splitlkr"><img src="./assets/projects/splitlkr.svg" alt="SplitLKR" width="100%" /></a>
+      <h4><a href="https://github.com/nadundeshitha/splitlkr">SplitLKR: LKR Expense Splitter PWA</a></h4>
+      <p>
+        <a href="https://splitlkr.vercel.app"><img alt="Live Full-Stack PWA" src="./assets/pills/metric-pwa.svg" height="24" /></a>&nbsp;<img alt="AI Receipt Scanning" src="./assets/pills/metric-ai-scan.svg" height="24" />
+      </p>
+      <p>Offline-first expense splitter for Sri Lankan Rupees with Gemini Vision receipt scanning, Supabase realtime sync, debt simplification, and PDF statements. <a href="https://splitlkr.vercel.app">Live App</a> · <a href="https://github.com/nadundeshitha/splitlkr">GitHub →</a></p>
+      <p><img alt="React, PWA, Supabase, Vercel" src="./assets/pills/tags-splitlkr.svg" height="24" /></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/nadundeshitha/uom-lms-gpa-calculator">
-        <img src="./assets/projects/uom_lms_gpa.svg" alt="UoM LMS GPA Calculator" width="100%" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/nadundeshitha/uom-lms-gpa-calculator">UoM LMS GPA Calculator</a></strong> — Chrome MV3 extension for automatic Final GPA &amp; What-If simulation.<br />
-      <sub>JavaScript · Chrome MV3 · <a href="https://nadundeshitha.online/assets/docs/uom-lms-gpa-calculator-v1.0.0.zip?v=2">ZIP</a> · <a href="https://github.com/nadundeshitha/uom-lms-gpa-calculator">GitHub →</a></sub>
+      <a href="https://github.com/nadundeshitha/uom-lms-gpa-calculator"><img src="./assets/projects/uom_lms_gpa.svg" alt="UoM LMS GPA Calculator" width="100%" /></a>
+      <h4><a href="https://github.com/nadundeshitha/uom-lms-gpa-calculator">UoM LMS GPA Calculator</a></h4>
+      <p>
+        <img alt="Chrome Extension (MV3)" src="./assets/pills/metric-mv3.svg" height="24" />&nbsp;<img alt="In-Page What-If Simulator" src="./assets/pills/metric-whatif.svg" height="24" />
+      </p>
+      <p>Privacy-first Chrome extension for UoM LearnOrg result sheets that computes Final GPA (4.2 &amp; 4.0 scales) with an inline What-If grade shifter. <a href="https://nadundeshitha.online/assets/docs/uom-lms-gpa-calculator-v1.0.0.zip?v=2">Download ZIP</a> · <a href="https://github.com/nadundeshitha/uom-lms-gpa-calculator">GitHub →</a></p>
+      <p><img alt="JavaScript, Chrome MV3, DOM Parsing, CSS" src="./assets/pills/tags-gpa.svg" height="24" /></p>
     </td>
   </tr>
 </table>
@@ -115,44 +86,43 @@ I focus on bridging the gap between physiological signal processing and robust h
   <table>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://lnkd.in/p/gyDrt53Q">
-          <img src="./assets/projects/fall_detection.jpg" alt="Wearable Fall Detection" width="100%" />
-        </a>
-        <br />
-        <strong><a href="https://lnkd.in/p/gyDrt53Q">Wearable Fall Detection &amp; Alert System</a></strong> — ESP32 custom PCB wearable with IMU, HR/SpO2, &lt;10s alerts &amp; 24h+ battery. <a href="https://lnkd.in/p/gyDrt53Q">Showcase →</a>
+        <a href="https://lnkd.in/p/gyDrt53Q"><img src="./assets/projects/fall_detection.jpg" alt="Wearable Fall Detection" width="100%" /></a>
+        <h4><a href="https://lnkd.in/p/gyDrt53Q">Wearable Fall Detection &amp; Alert System</a></h4>
+        <p>ESP32 custom PCB wearable integrating IMU, barometer, and HR/SpO2 sensors inside an ergonomic 3D-printed enclosure with &lt;10s alerts and 24h+ battery life. <a href="https://lnkd.in/p/gyDrt53Q">Showcase →</a></p>
+        <p><img alt="ESP32, Custom PCB, 3D Printing, IoT" src="./assets/pills/tags-fall.svg" height="24" /></p>
       </td>
       <td width="50%" valign="top">
         <img src="./assets/projects/stethoscope.jpg" alt="Analog Electronic Stethoscope" width="100%" />
-        <br />
-        <strong>Analog Electronic Stethoscope</strong> — Fully analog low-noise pre-amp, 20–600 Hz band-pass filter, and Class AB amplifier for heart &amp; lung sounds.
+        <h4>Analog Electronic Stethoscope</h4>
+        <p>Fully analog biomedical device capturing low-amplitude heart and lung sounds using a low-noise pre-amplifier, 20-600 Hz band-pass filter, and Class AB power amplifier.</p>
+        <p><img alt="Analog Electronics, Band-Pass Filter, LTspice" src="./assets/pills/tags-stetho.svg" height="24" /></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://lnkd.in/p/gAuVNeq7">
-          <img src="./assets/projects/analog_voltmeter.jpg" alt="Analog Voltmeter" width="100%" />
-        </a>
-        <br />
-        <strong><a href="https://lnkd.in/p/gAuVNeq7">Analog Voltmeter Design</a></strong> — Multi-range LTspice-simulated voltmeter on a custom low-noise PCB with ergonomic enclosure. <a href="https://lnkd.in/p/gAuVNeq7">Showcase →</a>
+        <a href="https://lnkd.in/p/gAuVNeq7"><img src="./assets/projects/analog_voltmeter.jpg" alt="Analog Voltmeter" width="100%" /></a>
+        <h4><a href="https://lnkd.in/p/gAuVNeq7">Analog Voltmeter Design</a></h4>
+        <p>Multi-range analog voltmeter simulated in LTspice with input protection, buffering, and low-pass filtering on a custom low-noise PCB. <a href="https://lnkd.in/p/gAuVNeq7">Showcase →</a></p>
+        <p><img alt="LTspice, Custom PCB, Instrumentation" src="./assets/pills/tags-voltmeter.svg" height="24" /></p>
       </td>
       <td width="50%" valign="top">
         <img src="./assets/projects/power_supply.jpg" alt="Switch Mode Bench Power Supply" width="100%" />
-        <br />
-        <strong>Switch Mode Bench Power Supply (30V, 5A)</strong> — 80–95% efficient variable supply with current limiting and short-circuit protection.
+        <h4>Switch Mode Bench Power Supply (30V, 5A)</h4>
+        <p>80-95% efficient variable switch-mode bench power supply with adjustable current limiting, short-circuit, and over-voltage protection.</p>
+        <p><img alt="Power Electronics, Hardware, CAD Design" src="./assets/pills/tags-psu.svg" height="24" /></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <img src="./assets/projects/4bit_adder_with_subtractor.jpg" alt="4-bit Adder-Subtractor Circuit" width="100%" />
-        <br />
-        <strong>4-bit Adder-Subtractor Circuit</strong> — K-map minimized digital logic verified in Logisim with a custom 5V regulator.
+        <h4>4-bit Adder-Subtractor Circuit</h4>
+        <p>4-bit digital logic adder-subtractor circuit integrated with a custom 5V regulator, minimized via Karnaugh maps and verified in Logisim.</p>
+        <p><img alt="Digital Logic, Logisim, 5V Regulator" src="./assets/pills/tags-adder.svg" height="24" /></p>
       </td>
       <td width="50%" valign="top">
-        <a href="https://nadundeshitha.online">
-          <img src="./assets/projects/portfolio.jpg" alt="Nadun Bandara Portfolio Website — nadundeshitha.online" width="100%" />
-        </a>
-        <br />
-        <strong><a href="https://nadundeshitha.online">Portfolio Website</a></strong> — Explore full project write-ups, coursework, certifications, and experience at <a href="https://nadundeshitha.online">nadundeshitha.online →</a>
+        <a href="https://nadundeshitha.online"><img src="./assets/projects/portfolio.jpg" alt="Nadun Bandara Portfolio Website" width="100%" /></a>
+        <h4><a href="https://nadundeshitha.online">Portfolio Website</a></h4>
+        <p>Explore full project write-ups, education, certifications, leadership, and experience at <a href="https://nadundeshitha.online">nadundeshitha.online →</a></p>
       </td>
     </tr>
   </table>
@@ -209,26 +179,8 @@ I focus on bridging the gap between physiological signal processing and robust h
 
 ---
 
-### Highlights
-
-- **Education:** B.Sc. Eng. (Hons) in Biomedical Engineering — University of Moratuwa (`2024 – Present`)
-- **Certifications:** [Machine Learning Specialization](https://coursera.org/share/b6963e962d949e6bb36fc48bf194efbc) (Stanford & DeepLearning.AI) · Deep Learning Specialization *(Ongoing)*
-- **Leadership:** Lead – Web, PR & Design at **Brainstorm 2026** · Graphic Designer at **IEEE EMBS UoM**
-
----
-
 ### GitHub Stats
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.zcy.dev/api?username=nadundeshitha&show_icons=true&rank_icon=github&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&icon_color=a855f7&border_color=1e293b&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.zcy.dev/api?username=nadundeshitha&show_icons=true&rank_icon=github&bg_color=ffffff&title_color=2563eb&text_color=334155&icon_color=8b5cf6&border_color=e2e8f0&border_radius=12" />
-    <img alt="GitHub Stats" src="https://github-readme-stats.zcy.dev/api?username=nadundeshitha&show_icons=true&rank_icon=github&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&icon_color=a855f7&border_color=1e293b&border_radius=12" height="165" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.zcy.dev/api/top-langs/?username=nadundeshitha&layout=compact&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&border_color=1e293b&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.zcy.dev/api/top-langs/?username=nadundeshitha&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=334155&border_color=e2e8f0&border_radius=12" />
-    <img alt="Top Languages" src="https://github-readme-stats.zcy.dev/api/top-langs/?username=nadundeshitha&layout=compact&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&border_color=1e293b&border_radius=12" height="165" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.zcy.dev/api?username=nadundeshitha&show_icons=true&rank_icon=github&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&icon_color=a855f7&border_color=1e293b&border_radius=12" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.zcy.dev/api?username=nadundeshitha&show_icons=true&rank_icon=github&bg_color=ffffff&title_color=2563eb&text_color=334155&icon_color=8b5cf6&border_color=e2e8f0&border_radius=12" /><img alt="GitHub Stats" src="https://github-readme-stats.zcy.dev/api?username=nadundeshitha&show_icons=true&rank_icon=github&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&icon_color=a855f7&border_color=1e293b&border_radius=12" height="165" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.zcy.dev/api/top-langs/?username=nadundeshitha&layout=compact&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&border_color=1e293b&border_radius=12" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.zcy.dev/api/top-langs/?username=nadundeshitha&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=334155&border_color=e2e8f0&border_radius=12" /><img alt="Top Languages" src="https://github-readme-stats.zcy.dev/api/top-langs/?username=nadundeshitha&layout=compact&bg_color=0c1222&title_color=3b82f6&text_color=cbd5e1&border_color=1e293b&border_radius=12" height="165" /></picture>
 </div>

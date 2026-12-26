@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 58" width="204" height="58" role="img" aria-label="LinkedIn — /in/nadundeshitha">
-  <rect x="1" y="1" width="202" height="56" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
-  <g transform="translate(19, 18)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 42" width="144" height="42" role="img" aria-label="LinkedIn">
+  <rect x="1" y="1" width="142" height="40" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <g transform="translate(24, 13) scale(0.73)">
     <path fill="#2563eb" d="M18.7 18.7h-3.25v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.32-1.96 2.69v5.19H8.54V8.24h3.12v1.43h.04c.44-.82 1.5-1.7 3.09-1.7 3.3 0 3.91 2.17 3.91 5v5.73zM4.89 6.81a1.89 1.89 0 1 1 0-3.78 1.89 1.89 0 0 1 0 3.78zM6.52 18.7H3.25V8.24h3.27V18.7zM20.37 0H1.62C.73 0 0 .71 0 1.58v18.84C0 21.29.73 22 1.62 22h18.75c.9 0 1.63-.71 1.63-1.58V1.58C22 .71 21.27 0 20.37 0z" />
   </g>
-  <text x="52" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">LinkedIn</text>
-  <text x="52" y="43" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748b">/in/nadundeshitha</text>
+  <text x="50" y="26" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">LinkedIn</text>
 </svg>
